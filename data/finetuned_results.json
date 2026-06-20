@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is the week 12 nomination that had a week 1 nomination of Maria Maxine and a week 2 nomination of Henri Satu?",
+    "expected": "SELECT week_12 FROM table_name_1 WHERE week_1 = \"maria maxine\" AND week_2 = \"henri satu\"",
+    "predicted": "SELECT week_12 FROM table_name_1 WHERE week_1 = \"maria maxine\" AND week_2 = \"henri satu\"",
+    "correct": true
+  },
+  {
+    "question": "Name the heightfor city of license of malone, ny",
+    "expected": "SELECT height_m___ft__ FROM table_name_44 WHERE city_of_license = \"malone, ny\"",
+    "predicted": "SELECT height_m___ft__ FROM table_name_44 WHERE city_of_license = \"malone, ny\"",
+    "correct": true
+  },
+  {
+    "question": "Name the class with call sign of wmhn",
+    "expected": "SELECT class FROM table_name_74 WHERE call_sign = \"wmhn\"",
+    "predicted": "SELECT class FROM table_name_74 WHERE call_sign = \"wmhn\"",
+    "correct": true
+  },
+  {
+    "question": "Name the frequency with class of b",
+    "expected": "SELECT frequency FROM table_name_78 WHERE class = \"b\"",
+    "predicted": "SELECT frequency FROM table_name_78 WHERE class = \"b\"",
+    "correct": true
+  },
+  {
+    "question": "Name the city of license with frequency of 90.1 fm",
+    "expected": "SELECT city_of_license FROM table_name_37 WHERE frequency = \"90.1 fm\"",
+    "predicted": "SELECT city_of_license FROM table_name_37 WHERE frequency = \"90.1 fm\"",
+    "correct": true
+  },
+  {
+    "question": "Name the total number of ERP/Power W for frequency of 89.3 fm and facility ID less than 40430",
+    "expected": "SELECT COUNT(erp___power_w) FROM table_name_34 WHERE frequency = \"89.3 fm\" AND facility_id < 40430",
+    "predicted": "SELECT COUNT(erp___power_w) FROM table_name_34 WHERE frequency = \"89.3 fm\" AND facility_id < 40430",
+    "correct": true
+  },
+  {
+    "question": "What is the Engine(s) that has  f Tyres in 1971?",
+    "expected": "SELECT engine_s_ FROM table_name_68 WHERE tyres = \"f\" AND year = 1971",
+    "predicted": "SELECT engine_s_ FROM table_name_68 WHERE tyres = \"f\" AND year = 1971",
+    "correct": true
+  },
+  {
+    "question": "What was the attendance on June 27?",
+    "expected": "SELECT MIN(att) FROM table_name_6 WHERE date = \"june 27\"",
+    "predicted": "SELECT SUM(att) FROM table_name_6 WHERE date = \"june 27\"",
+    "correct": false
+  },
+  {
+    "question": "Name the surface for 12 september 2006",
+    "expected": "SELECT surface FROM table_name_3 WHERE date = \"12 september 2006\"",
+    "predicted": "SELECT surface FROM table_name_3 WHERE date = \"12 september 2006\"",
+    "correct": true
+  },
+  {
+    "question": "Name the score for opponent in the final being paul baccanello",
+    "expected": "SELECT score FROM table_name_46 WHERE opponent_in_the_final = \"paul baccanello\"",
+    "predicted": "SELECT score FROM table_name_46 WHERE opponent_in_the_final = \"paul baccanello\"",
+    "correct": true
+  },
+  {
+    "question": "Name the surface for 20 march 2007",
+    "expected": "SELECT surface FROM table_name_5 WHERE date = \"20 march 2007\"",
+    "predicted": "SELECT surface FROM table_name_5 WHERE date = \"20 march 2007\"",
+    "correct": true
+  },
+  {
+    "question": "Name the date for opponent in the final being ignasi villacampa",
+    "expected": "SELECT date FROM table_name_5 WHERE opponent_in_the_final = \"ignasi villacampa\"",
+    "predicted": "SELECT date FROM table_name_5 WHERE opponent_in_the_final = \"ignasi villacampa\"",
+    "correct": true
+  },
+  {
+    "question": "Name the tournament for grass surface and opponent in the final being paul baccanello",
+    "expected": "SELECT tournament FROM table_name_11 WHERE surface = \"grass\" AND opponent_in_the_final = \"paul baccanello\"",
+    "predicted": "SELECT tournament FROM table_name_11 WHERE surface = \"grass\" AND opponent_in_the_final = \"paul baccanello\"",
+    "correct": true
+  },
+  {
+    "question": "When is the earliest year in milan that guillermo vilas was champion?",
+    "expected": "SELECT MIN(year) FROM table_name_43 WHERE location = \"milan\" AND champion = \"guillermo vilas\"",
+    "predicted": "SELECT MIN(year) FROM table_name_43 WHERE location = \"milan\" AND champion = \"guillermo vilas\"",
+    "correct": true
+  },
+  {
+    "question": "Where in 1985 was tim mayotte runner up?",
+    "expected": "SELECT location FROM table_name_13 WHERE year > 1985 AND runner_up = \"tim mayotte\"",
+    "predicted": "SELECT location FROM table_name_13 WHERE year = \"1985\" AND runner_up = \"tim mayotte\"",
+    "correct": false
+  },
+  {
+    "question": "What was the score when stefan edberg won after 1978?",
+    "expected": "SELECT score FROM table_name_68 WHERE year > 1978 AND champion = \"stefan edberg\"",
+    "predicted": "SELECT score FROM table_name_68 WHERE year > 1978 AND champion = \"stefan edberg\"",
+    "correct": true
+  },
+  {
+    "question": "What is the Facility ID that has a City of license of wheeling, and a ERP kW less than 4.5?",
+    "expected": "SELECT MAX(facility_id) FROM table_name_52 WHERE city_of_license = \"wheeling\" AND erp_kw < 4.5",
+    "predicted": "SELECT SUM(facility_id) FROM table_name_52 WHERE city_of_license = \"wheeling\" AND erp_kw < 4.5",
+    "correct": false
+  },
+  {
+    "question": "What is the City of license that has a ERP kW more than 4.5 and w23dr-d?",
+    "expected": "SELECT city_of_license FROM table_name_45 WHERE erp_kw > 4.5 AND station = \"w23dr-d\"",
+    "predicted": "SELECT city_of_license FROM table_name_45 WHERE erp_kw > 4.5 AND station = \"w23dr-d\"",
+    "correct": true
+  },
+  {
+    "question": "What is the location that has a date of demolition of 1940 and has a church named Christ Church Greyfriars?",
+    "expected": "SELECT location FROM table_name_46 WHERE date_of_demolition = 1940 AND church_name = \"christ church greyfriars\"",
+    "predicted": "SELECT location FROM table_name_46 WHERE date_of_demolition = \"1940\" AND church_name = \"christ church greyfriars\"",
+    "correct": false
+  },
+  {
+    "question": "How many dates of demolition are located on Wood Street?",
+    "expected": "SELECT COUNT(date_of_demolition) FROM table_name_7 WHERE location = \"wood street\"",
+    "predicted": "SELECT COUNT(date_of_demolition) FROM table_name_7 WHERE location = \"wood street\"",
+    "correct": true
+  },
+  {
+    "question": "What was Olga Govortsova's score when she played on a clay surface on 19 May 2008?",
+    "expected": "SELECT score FROM table_name_11 WHERE surface = \"clay\" AND date = \"19 may 2008\"",
+    "predicted": "SELECT score FROM table_name_11 WHERE surface = \"clay\" AND date = \"19 may 2008\"",
+    "correct": true
+  },
+  {
+    "question": "What was Olga Govortsova's outcome when she played on a grass surface?",
+    "expected": "SELECT outcome FROM table_name_59 WHERE surface = \"grass\"",
+    "predicted": "SELECT outcome FROM table_name_59 WHERE surface = \"grass\"",
+    "correct": true
+  },
+  {
+    "question": "What was Olga Govortsova's goal when she played on a clay surface on 26 May 2012?",
+    "expected": "SELECT score FROM table_name_84 WHERE surface = \"clay\" AND date = \"26 may 2012\"",
+    "predicted": "SELECT score FROM table_name_84 WHERE surface = \"clay\" AND date = \"26 may 2012\"",
+    "correct": true
+  },
+  {
+    "question": "Which mountain range has a rank of 19?",
+    "expected": "SELECT mountain_range FROM table_name_35 WHERE rank = 19",
+    "predicted": "SELECT mountain_range FROM table_name_35 WHERE rank = \"19\"",
+    "correct": false
+  },
+  {
+    "question": "Which location includes Coast Mountains with a rank less than 18 at Skihist Mountain?",
+    "expected": "SELECT location FROM table_name_41 WHERE mountain_range = \"coast mountains\" AND rank < 18 AND mountain_peak = \"skihist mountain\"",
+    "predicted": "SELECT location FROM table_name_41 WHERE mountain_range = \"coast mountains\" AND rank < 18 AND mountain_peak = \"skihist mountain\"",
+    "correct": true
+  },
+  {
+    "question": "Which mountain range includes Mount Hubbard?",
+    "expected": "SELECT mountain_range FROM table_name_64 WHERE mountain_peak = \"mount hubbard\"",
+    "predicted": "SELECT mountain_range FROM table_name_64 WHERE mountain_peak = \"mount hubbard\"",
+    "correct": true
+  },
+  {
+    "question": "Which province includes Axel Heiberg Island?",
+    "expected": "SELECT province FROM table_name_25 WHERE mountain_range = \"axel heiberg island\"",
+    "predicted": "SELECT province FROM table_name_25 WHERE mountain_range = \"axel heiberg island\"",
+    "correct": true
+  },
+  {
+    "question": "What are the notes of events that finished in 12th position?",
+    "expected": "SELECT notes FROM table_name_94 WHERE position = \"12th\"",
+    "predicted": "SELECT notes FROM table_name_94 WHERE position = \"12th\"",
+    "correct": true
+  },
+  {
+    "question": "Which venue was finished in 2nd position in 1985?",
+    "expected": "SELECT venue FROM table_name_40 WHERE position = \"2nd\" AND year = 1985",
+    "predicted": "SELECT venue FROM table_name_40 WHERE position = \"2nd\" AND year = 1985",
+    "correct": true
+  },
+  {
+    "question": "What is the average year of events that took place in Antwerp, Belgium?",
+    "expected": "SELECT AVG(year) FROM table_name_97 WHERE venue = \"antwerp, belgium\"",
+    "predicted": "SELECT AVG(year) FROM table_name_97 WHERE venue = \"antwerp, belgium\"",
+    "correct": true
+  },
+  {
+    "question": "What's the year of the event that took place most recently in Antwerp, Belgium with team competition notes?",
+    "expected": "SELECT MAX(year) FROM table_name_42 WHERE notes = \"team competition\" AND venue = \"antwerp, belgium\"",
+    "predicted": "SELECT MAX(year) FROM table_name_42 WHERE notes = \"team\" AND venue = \"antwerp, belgium\"",
+    "correct": false
+  },
+  {
+    "question": "What was the label's format LP and catalog of CH-9192?",
+    "expected": "SELECT label FROM table_name_76 WHERE format = \"lp\" AND catalog = \"ch-9192\"",
+    "predicted": "SELECT label FROM table_name_76 WHERE format = \"lp\" AND catalog = \"ch-9192\"",
+    "correct": true
+  },
+  {
+    "question": "When was Catalog CHD-9192 published?",
+    "expected": "SELECT date FROM table_name_66 WHERE catalog = \"chd-9192\"",
+    "predicted": "SELECT date FROM table_name_66 WHERE catalog = \"chd-9192\"",
+    "correct": true
+  },
+  {
+    "question": "I need the FCC info on the radio Frequency MHz 107.5?",
+    "expected": "SELECT fcc_info FROM table_name_64 WHERE frequency_mhz = 107.5",
+    "predicted": "SELECT fcc_info FROM table_name_64 WHERE frequency_mhz = \"107.5\"",
+    "correct": false
+  },
+  {
+    "question": "Give me the MHz Frequency of Allapattah, Florida.",
+    "expected": "SELECT frequency_mhz FROM table_name_28 WHERE city_of_license = \"allapattah, florida\"",
+    "predicted": "SELECT frequency_mhz FROM table_name_28 WHERE city_of_license = \"allapattah, florida\"",
+    "correct": true
+  },
+  {
+    "question": "What class does the w298ak sign belong to?",
+    "expected": "SELECT class FROM table_name_10 WHERE call_sign = \"w298ak\"",
+    "predicted": "SELECT class FROM table_name_10 WHERE call_sign = \"w298ak\"",
+    "correct": true
+  },
+  {
+    "question": "What class is ERP W of 800?",
+    "expected": "SELECT class FROM table_name_9 WHERE erp_w = 800",
+    "predicted": "SELECT class FROM table_name_9 WHERE erp_w = \"800\"",
+    "correct": false
+  },
+  {
+    "question": "What is the total of Goals Conceded that has Points smaller than 21 and a Lost thats smaller than 8?",
+    "expected": "SELECT SUM(goals_conceded) FROM table_name_10 WHERE points < 21 AND lost < 8",
+    "predicted": "SELECT SUM(goals_conceded) FROM table_name_10 WHERE points < 21 AND lost < 8",
+    "correct": true
+  },
+  {
+    "question": "What's the total of Lost that's got Points larger than 28, Draw of 5, and Place that's smaller than 1?",
+    "expected": "SELECT SUM(lost) FROM table_name_69 WHERE points > 28 AND draw = 5 AND place < 1",
+    "predicted": "SELECT SUM(lost) FROM table_name_69 WHERE points > 28 AND draw = 5 AND place < 1",
+    "correct": true
+  },
+  {
+    "question": "What's the total of Goals Scored with Points that's smaller than 27, and a Team of C.D. Atl\u00e9tico Balboa?",
+    "expected": "SELECT SUM(goals_scored) FROM table_name_40 WHERE points < 27 AND team = \"c.d. atl\u00e9tico balboa\"",
+    "predicted": "SELECT SUM(goals_scored) FROM table_name_40 WHERE points < 27 AND team = \"c.d. atl\u00e9tico balboa\"",
+    "correct": true
+  },
+  {
+    "question": "What is listed as the Highest Played and that has a Place that is larger than 10?",
+    "expected": "SELECT MAX(played) FROM table_name_9 WHERE place > 10",
+    "predicted": "SELECT MAX(played) FROM table_name_9 WHERE place > 10",
+    "correct": true
+  },
+  {
+    "question": "What is listed as the Highest Played, has Points of 17, and Draw that is smaller than 5?",
+    "expected": "SELECT MAX(played) FROM table_name_19 WHERE points = 17 AND draw < 5",
+    "predicted": "SELECT MAX(played) FROM table_name_19 WHERE points = 17 AND draw < 5",
+    "correct": true
+  },
+  {
+    "question": "When was the game that ended with a score of 6-4?",
+    "expected": "SELECT date FROM table_name_38 WHERE score = \"6-4\"",
+    "predicted": "SELECT date FROM table_name_38 WHERE score = \"6-4\"",
+    "correct": true
+  },
+  {
+    "question": "What was the score on April 8?",
+    "expected": "SELECT score FROM table_name_39 WHERE date = \"april 8\"",
+    "predicted": "SELECT score FROM table_name_39 WHERE date = \"april 8\"",
+    "correct": true
+  },
+  {
+    "question": "What was the decision in Minnesota?",
+    "expected": "SELECT decision FROM table_name_12 WHERE home = \"minnesota\"",
+    "predicted": "SELECT decision FROM table_name_12 WHERE home = \"minnesota\"",
+    "correct": true
+  },
+  {
+    "question": "Which score has a record of 58\u201315\u20138?",
+    "expected": "SELECT score FROM table_name_80 WHERE record = \"58\u201315\u20138\"",
+    "predicted": "SELECT score FROM table_name_80 WHERE record = \"58\u201315\u20138\"",
+    "correct": true
+  },
+  {
+    "question": "Which section has a level of Tier 3, is in the 6th position, and is in the 1937-38 season?",
+    "expected": "SELECT section FROM table_name_74 WHERE level = \"tier 3\" AND position = \"6th\" AND season = \"1937-38\"",
+    "predicted": "SELECT section FROM table_name_74 WHERE level = \"tier 3\" AND position = \"6th\" AND season = \"1937-38\"",
+    "correct": true
+  },
+  {
+    "question": "Which section is in the 6th position?",
+    "expected": "SELECT section FROM table_name_8 WHERE position = \"6th\"",
+    "predicted": "SELECT section FROM table_name_8 WHERE position = \"6th\"",
+    "correct": true
+  },
+  {
+    "question": "Name the attendance with date of june 11",
+    "expected": "SELECT attendance FROM table_name_92 WHERE date = \"june 11\"",
+    "predicted": "SELECT attendance FROM table_name_92 WHERE date = \"june 11\"",
+    "correct": true
+  },
+  {
+    "question": "Which partnership has a run number of 27?",
+    "expected": "SELECT partnerships FROM table_name_70 WHERE runs = \"27\"",
+    "predicted": "SELECT partnerships FROM table_name_70 WHERE runs = \"27\"",
+    "correct": true
+  },
+  {
+    "question": "What venue did the parntership of shoaib malik / misbah-ul-haq occur?",
+    "expected": "SELECT venue FROM table_name_79 WHERE partnerships = \"shoaib malik / misbah-ul-haq\"",
+    "predicted": "SELECT venue FROM table_name_79 WHERE partnerships = \"shoaib malik / misbah-ul-haq\"",
+    "correct": true
+  },
+  {
+    "question": "What venue did the partnership of herschelle gibbs / justin kemp happen?",
+    "expected": "SELECT venue FROM table_name_74 WHERE partnerships = \"herschelle gibbs / justin kemp\"",
+    "predicted": "SELECT venue FROM table_name_74 WHERE partnerships = \"herschelle gibbs / justin kemp\"",
+    "correct": true
+  },
+  {
+    "question": "What is the number Played that has 310 Points for?",
+    "expected": "SELECT played FROM table_name_77 WHERE points_for = \"310\"",
+    "predicted": "SELECT played FROM table_name_77 WHERE points_for = \"310\"",
+    "correct": true
+  },
+  {
+    "question": "What Losing bonus has a Points against of 588?",
+    "expected": "SELECT losing_bonus FROM table_name_62 WHERE points_against = \"588\"",
+    "predicted": "SELECT losing_bonus FROM table_name_62 WHERE points_against = \"588\"",
+    "correct": true
+  },
+  {
+    "question": "What Tries against has a Losing bonus of 7?",
+    "expected": "SELECT tries_against FROM table_name_43 WHERE losing_bonus = \"7\"",
+    "predicted": "SELECT tries_against FROM table_name_43 WHERE losing_bonus = \"7\"",
+    "correct": true
+  },
+  {
+    "question": "What Try bonus has a Points against of 488?",
+    "expected": "SELECT try_bonus FROM table_name_61 WHERE points_against = \"488\"",
+    "predicted": "SELECT try_bonus FROM table_name_61 WHERE points_against = \"488\"",
+    "correct": true
+  },
+  {
+    "question": "What Points for has a Try bonus of 140?",
+    "expected": "SELECT points_for FROM table_name_26 WHERE try_bonus = \"140\"",
+    "predicted": "SELECT points_for FROM table_name_26 WHERE try_bonus = \"140\"",
+    "correct": true
+  },
+  {
+    "question": "What Drawn has a Tries against of 0?",
+    "expected": "SELECT drawn FROM table_name_90 WHERE tries_against = \"0\"",
+    "predicted": "SELECT drawn FROM table_name_90 WHERE tries_against = \"0\"",
+    "correct": true
+  },
+  {
+    "question": "What is the days held the champion with a reign larger than 3 and 1 defense has?",
+    "expected": "SELECT days_held FROM table_name_48 WHERE reign > 3 AND defenses = 1",
+    "predicted": "SELECT days_held FROM table_name_48 WHERE reign > 3 AND defenses = \"1\"",
+    "correct": false
+  },
+  {
+    "question": "What is the days held the champion with a reign larger than 3 and less than 1 defense has?",
+    "expected": "SELECT days_held FROM table_name_1 WHERE reign > 3 AND defenses < 1",
+    "predicted": "SELECT days_held FROM table_name_1 WHERE reign > 3 AND defenses < 1",
+    "correct": true
+  },
+  {
+    "question": "What is the average defenses a champion with 404 days held and a reign larger than 1 has?",
+    "expected": "SELECT AVG(defenses) FROM table_name_57 WHERE days_held = \"404\" AND reign > 1",
+    "predicted": "SELECT AVG(defenses) FROM table_name_57 WHERE days_held = 404 AND reign > 1",
+    "correct": false
+  },
+  {
+    "question": "What is the lowest defense a champion with 345 days held has?",
+    "expected": "SELECT MIN(defenses) FROM table_name_46 WHERE days_held = \"345\"",
+    "predicted": "SELECT MIN(defenses) FROM table_name_46 WHERE days_held = \"345\"",
+    "correct": true
+  },
+  {
+    "question": "On what date was there a record of 76-72?",
+    "expected": "SELECT date FROM table_name_6 WHERE record = \"76-72\"",
+    "predicted": "SELECT date FROM table_name_6 WHERE record = \"76-72\"",
+    "correct": true
+  },
+  {
+    "question": "What was the attendance that had a loss of Ponson (1-5)?",
+    "expected": "SELECT attendance FROM table_name_58 WHERE loss = \"ponson (1-5)\"",
+    "predicted": "SELECT attendance FROM table_name_58 WHERE loss = \"ponson (1-5)\"",
+    "correct": true
+  },
+  {
+    "question": "On which day was there a record of 36-39?",
+    "expected": "SELECT date FROM table_name_70 WHERE record = \"36-39\"",
+    "predicted": "SELECT date FROM table_name_70 WHERE record = \"36-39\"",
+    "correct": true
+  },
+  {
+    "question": "On what day was the record 30-31?",
+    "expected": "SELECT date FROM table_name_88 WHERE record = \"30-31\"",
+    "predicted": "SELECT date FROM table_name_88 WHERE record = \"30-31\"",
+    "correct": true
+  },
+  {
+    "question": "Who was the opponent at the game that had a loss of Leonard (7\u20138)?",
+    "expected": "SELECT opponent FROM table_name_82 WHERE loss = \"leonard (7\u20138)\"",
+    "predicted": "SELECT opponent FROM table_name_82 WHERE loss = \"leonard (7\u20138)\"",
+    "correct": true
+  },
+  {
+    "question": "What was the score of the game when the record was 18\u201343?",
+    "expected": "SELECT score FROM table_name_3 WHERE record = \"18\u201343\"",
+    "predicted": "SELECT score FROM table_name_3 WHERE record = \"18\u201343\"",
+    "correct": true
+  },
+  {
+    "question": "What was the score of the game against the Royals when the record was 24\u201352?",
+    "expected": "SELECT score FROM table_name_75 WHERE opponent = \"royals\" AND record = \"24\u201352\"",
+    "predicted": "SELECT score FROM table_name_75 WHERE opponent = \"royals\" AND record = \"24\u201352\"",
+    "correct": true
+  },
+  {
+    "question": "What was the score of the game when the record was 22\u201346?",
+    "expected": "SELECT score FROM table_name_36 WHERE record = \"22\u201346\"",
+    "predicted": "SELECT score FROM table_name_36 WHERE record = \"22\u201346\"",
+    "correct": true
+  },
+  {
+    "question": "What is the real name of the person whose primary military specialty is shock paratrooper?",
+    "expected": "SELECT real_name FROM table_name_51 WHERE primary_military_speciality = \"shock paratrooper\"",
+    "predicted": "SELECT real_name FROM table_name_51 WHERE primary_military_speciality = \"shock paratrooper\"",
+    "correct": true
+  },
+  {
+    "question": "What is the birthplace of Pete Sanderson?",
+    "expected": "SELECT birthplace FROM table_name_71 WHERE real_name = \"pete sanderson\"",
+    "predicted": "SELECT birthplace FROM table_name_71 WHERE real_name = \"pete sanderson\"",
+    "correct": true
+  },
+  {
+    "question": "What role did Jean-Luc Bouvier serve?",
+    "expected": "SELECT function__figure_ FROM table_name_30 WHERE real_name = \"jean-luc bouvier\"",
+    "predicted": "SELECT function__figure_ FROM table_name_30 WHERE real_name = \"jean-luc bouvier\"",
+    "correct": true
+  },
+  {
+    "question": "What is the real name of the person who is a pilot of the silent attack kayak?",
+    "expected": "SELECT real_name FROM table_name_28 WHERE function__figure_ = \"pilot of the silent attack kayak\"",
+    "predicted": "SELECT real_name FROM table_name_28 WHERE function__figure_ = \"pilot of the silent attack kayak\"",
+    "correct": true
+  },
+  {
+    "question": "What is the code name of the person born in Liverpool?",
+    "expected": "SELECT code_name FROM table_name_94 WHERE birthplace = \"liverpool\"",
+    "predicted": "SELECT code_name FROM table_name_94 WHERE birthplace = \"liverpool\"",
+    "correct": true
+  },
+  {
+    "question": "What is the names for the medalist in the sport of canoeing?",
+    "expected": "SELECT name FROM table_name_25 WHERE sport = \"canoeing\"",
+    "predicted": "SELECT name FROM table_name_25 WHERE sport = \"canoeing\"",
+    "correct": true
+  },
+  {
+    "question": "What games had the women's half middleweight event?",
+    "expected": "SELECT games FROM table_name_90 WHERE event = \"women's half middleweight\"",
+    "predicted": "SELECT games FROM table_name_90 WHERE event = \"women's half middleweight\"",
+    "correct": true
+  },
+  {
+    "question": "Who received the bronze medal in the 2000 Sydney games?",
+    "expected": "SELECT name FROM table_name_95 WHERE medal = \"bronze\" AND games = \"2000 sydney\"",
+    "predicted": "SELECT name FROM table_name_95 WHERE medal = \"bronze\" AND games = \"2000 sydney\"",
+    "correct": true
+  },
+  {
+    "question": "How many people attended when opponent was twins?",
+    "expected": "SELECT COUNT(attendance) FROM table_name_80 WHERE opponent = \"twins\"",
+    "predicted": "SELECT attendance FROM table_name_80 WHERE opponent = \"twins\"",
+    "correct": false
+  },
+  {
+    "question": "Which date has a Record of 41-46?",
+    "expected": "SELECT date FROM table_name_55 WHERE record = \"41-46\"",
+    "predicted": "SELECT date FROM table_name_55 WHERE record = \"41-46\"",
+    "correct": true
+  },
+  {
+    "question": "Which score has a Record of 48-55?",
+    "expected": "SELECT score FROM table_name_66 WHERE record = \"48-55\"",
+    "predicted": "SELECT score FROM table_name_66 WHERE record = \"48-55\"",
+    "correct": true
+  },
+  {
+    "question": "Which score has a Record of 44-49?",
+    "expected": "SELECT score FROM table_name_96 WHERE record = \"44-49\"",
+    "predicted": "SELECT score FROM table_name_96 WHERE record = \"44-49\"",
+    "correct": true
+  },
+  {
+    "question": "Which score has an Opponent of white sox, and a Record of 2-0?",
+    "expected": "SELECT score FROM table_name_92 WHERE opponent = \"white sox\" AND record = \"2-0\"",
+    "predicted": "SELECT score FROM table_name_92 WHERE opponent = \"white sox\" AND record = \"2-0\"",
+    "correct": true
+  },
+  {
+    "question": "How many votes did candice sjostrom receive?",
+    "expected": "SELECT AVG(popular_votes) FROM table_name_94 WHERE candidate = \"candice sjostrom\"",
+    "predicted": "SELECT SUM(popular_votes) FROM table_name_94 WHERE candidate = \"candice sjostrom\"",
+    "correct": false
+  },
+  {
+    "question": "What percentage did chris wright receive?",
+    "expected": "SELECT percentage FROM table_name_23 WHERE candidate = \"chris wright\"",
+    "predicted": "SELECT percentage FROM table_name_23 WHERE candidate = \"chris wright\"",
+    "correct": true
+  },
+  {
+    "question": "How many votes for the candidate after 1992, 1.59% of the vote, and the office of us representative 4?",
+    "expected": "SELECT AVG(popular_votes) FROM table_name_2 WHERE office = \"us representative 4\" AND percentage = \"1.59%\" AND year > 1992",
+    "predicted": "SELECT SUM(popular_votes) FROM table_name_2 WHERE office = \"us representative 4\" AND percentage < 1.59 AND year > 1992",
+    "correct": false
+  },
+  {
+    "question": "What years did J. Smith Young serve as a Representative?",
+    "expected": "SELECT years FROM table_name_36 WHERE representative = \"j. smith young\"",
+    "predicted": "SELECT years FROM table_name_36 WHERE representative = \"j. smith young\"",
+    "correct": true
+  },
+  {
+    "question": "Which party did Thomas L. Young belong to?",
+    "expected": "SELECT party FROM table_name_58 WHERE representative = \"thomas l. young\"",
+    "predicted": "SELECT party FROM table_name_58 WHERE representative = \"thomas l. young\"",
+    "correct": true
+  },
+  {
+    "question": "What is the lowest total amount of medals from countries with 0 gold medals, more than 2 bronze medals, and more than 1 silver medal?",
+    "expected": "SELECT MIN(total) FROM table_name_57 WHERE gold = 0 AND bronze > 2 AND silver > 1",
+    "predicted": "SELECT MIN(total) FROM table_name_57 WHERE gold = 0 AND bronze > 2 AND silver > 1",
+    "correct": true
+  },
+  {
+    "question": "What is the total number of silver medals for countries of rank 14, with less than 1 total medals?",
+    "expected": "SELECT SUM(silver) FROM table_name_66 WHERE rank = \"14\" AND total < 1",
+    "predicted": "SELECT SUM(silver) FROM table_name_66 WHERE rank = \"14\" AND total < 1",
+    "correct": true
+  },
+  {
+    "question": "How many tackles for the player with over 0 fumble recovries and 0 forced fumbles?",
+    "expected": "SELECT COUNT(total) FROM table_name_96 WHERE fumble_rec > 0 AND fumble_force = 0",
+    "predicted": "SELECT COUNT(total) FROM table_name_96 WHERE fumble_rec > 0 AND fumble_force = \"0\"",
+    "correct": false
+  },
+  {
+    "question": "How many forced fumbles for jim laney with under 2 solo tackles?",
+    "expected": "SELECT COUNT(fumble_force) FROM table_name_20 WHERE solo < 2 AND player = \"jim laney\"",
+    "predicted": "SELECT COUNT(fumble_force) FROM table_name_20 WHERE solo < 2 AND player = \"jim laney\"",
+    "correct": true
+  },
+  {
+    "question": "What is the high total for players with over 15 solo tackles?",
+    "expected": "SELECT MAX(total) FROM table_name_31 WHERE solo > 15",
+    "predicted": "SELECT MAX(total) FROM table_name_31 WHERE solo > 15",
+    "correct": true
+  },
+  {
+    "question": "How many fumble recoveries for scott gajos with 0 forced fubmles, 0 sacks, and under 2 solo tackles?",
+    "expected": "SELECT SUM(fumble_rec) FROM table_name_65 WHERE sacks = \"0\" AND fumble_force = \"0\" AND player = \"scott gajos\" AND solo < 2",
+    "predicted": "SELECT SUM(fumble_rec) FROM table_name_65 WHERE sacks = \"0\" AND fumble_force < 0 AND player = \"scott gajos\" AND solo > 2",
+    "correct": false
+  },
+  {
+    "question": "Who is the Opponent playing at 20:00 GMT at Camp Nou?",
+    "expected": "SELECT opponent FROM table_name_64 WHERE time = \"20:00 gmt\" AND ground = \"camp nou\"",
+    "predicted": "SELECT opponent FROM table_name_64 WHERE time = \"20:00\" AND ground = \"camp nou\"",
+    "correct": false
+  },
+  {
+    "question": "What time was the match played with a score of 3-2?",
+    "expected": "SELECT time FROM table_name_35 WHERE score = \"3-2\"",
+    "predicted": "SELECT time FROM table_name_35 WHERE score = \"3-2\"",
+    "correct": true
+  },
+  {
+    "question": "On which ground did the team play Aston Villa?",
+    "expected": "SELECT ground FROM table_name_83 WHERE opponent = \"aston villa\"",
+    "predicted": "SELECT ground FROM table_name_83 WHERE opponent = \"aston villa\"",
+    "correct": true
+  },
+  {
+    "question": "What kind of competition was it at San Siro at 18:30 GMT?",
+    "expected": "SELECT competition FROM table_name_60 WHERE ground = \"san siro\" AND time = \"18:30 gmt\"",
+    "predicted": "SELECT competition FROM table_name_60 WHERE ground = \"san siro\" AND time = \"18:30 gmt\"",
+    "correct": true
+  },
+  {
+    "question": "What is the total number of decile for the redwood school locality?",
+    "expected": "SELECT COUNT(decile) FROM table_name_34 WHERE name = \"redwood school\"",
+    "predicted": "SELECT COUNT(decile) FROM table_name_34 WHERE name = \"redwood school\"",
+    "correct": true
+  },
+  {
+    "question": "Which report includes a Circuit of Tripoli?",
+    "expected": "SELECT report FROM table_name_71 WHERE circuit = \"tripoli\"",
+    "predicted": "SELECT report FROM table_name_71 WHERE circuit = \"tripoli\"",
+    "correct": true
+  }
+]

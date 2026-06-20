@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.npy
+*.pt
+*.bin
+model/
+outputs/
+data/train.json

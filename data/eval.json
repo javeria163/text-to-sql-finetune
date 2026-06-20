@@ -1,0 +1,502 @@
+[
+  {
+    "question": "What is the week 12 nomination that had a week 1 nomination of Maria Maxine and a week 2 nomination of Henri Satu?",
+    "context": "CREATE TABLE table_name_1 (week_12 VARCHAR, week_1 VARCHAR, week_2 VARCHAR)",
+    "query": "SELECT week_12 FROM table_name_1 WHERE week_1 = \"maria maxine\" AND week_2 = \"henri satu\""
+  },
+  {
+    "question": "Name the heightfor city of license of malone, ny",
+    "context": "CREATE TABLE table_name_44 (height_m___ft__ VARCHAR, city_of_license VARCHAR)",
+    "query": "SELECT height_m___ft__ FROM table_name_44 WHERE city_of_license = \"malone, ny\""
+  },
+  {
+    "question": "Name the class with call sign of wmhn",
+    "context": "CREATE TABLE table_name_74 (class VARCHAR, call_sign VARCHAR)",
+    "query": "SELECT class FROM table_name_74 WHERE call_sign = \"wmhn\""
+  },
+  {
+    "question": "Name the frequency with class of b",
+    "context": "CREATE TABLE table_name_78 (frequency VARCHAR, class VARCHAR)",
+    "query": "SELECT frequency FROM table_name_78 WHERE class = \"b\""
+  },
+  {
+    "question": "Name the city of license with frequency of 90.1 fm",
+    "context": "CREATE TABLE table_name_37 (city_of_license VARCHAR, frequency VARCHAR)",
+    "query": "SELECT city_of_license FROM table_name_37 WHERE frequency = \"90.1 fm\""
+  },
+  {
+    "question": "Name the total number of ERP/Power W for frequency of 89.3 fm and facility ID less than 40430",
+    "context": "CREATE TABLE table_name_34 (erp___power_w VARCHAR, frequency VARCHAR, facility_id VARCHAR)",
+    "query": "SELECT COUNT(erp___power_w) FROM table_name_34 WHERE frequency = \"89.3 fm\" AND facility_id < 40430"
+  },
+  {
+    "question": "What is the Engine(s) that has  f Tyres in 1971?",
+    "context": "CREATE TABLE table_name_68 (engine_s_ VARCHAR, tyres VARCHAR, year VARCHAR)",
+    "query": "SELECT engine_s_ FROM table_name_68 WHERE tyres = \"f\" AND year = 1971"
+  },
+  {
+    "question": "What was the attendance on June 27?",
+    "context": "CREATE TABLE table_name_6 (att INTEGER, date VARCHAR)",
+    "query": "SELECT MIN(att) FROM table_name_6 WHERE date = \"june 27\""
+  },
+  {
+    "question": "Name the surface for 12 september 2006",
+    "context": "CREATE TABLE table_name_3 (surface VARCHAR, date VARCHAR)",
+    "query": "SELECT surface FROM table_name_3 WHERE date = \"12 september 2006\""
+  },
+  {
+    "question": "Name the score for opponent in the final being paul baccanello",
+    "context": "CREATE TABLE table_name_46 (score VARCHAR, opponent_in_the_final VARCHAR)",
+    "query": "SELECT score FROM table_name_46 WHERE opponent_in_the_final = \"paul baccanello\""
+  },
+  {
+    "question": "Name the surface for 20 march 2007",
+    "context": "CREATE TABLE table_name_5 (surface VARCHAR, date VARCHAR)",
+    "query": "SELECT surface FROM table_name_5 WHERE date = \"20 march 2007\""
+  },
+  {
+    "question": "Name the date for opponent in the final being ignasi villacampa",
+    "context": "CREATE TABLE table_name_5 (date VARCHAR, opponent_in_the_final VARCHAR)",
+    "query": "SELECT date FROM table_name_5 WHERE opponent_in_the_final = \"ignasi villacampa\""
+  },
+  {
+    "question": "Name the tournament for grass surface and opponent in the final being paul baccanello",
+    "context": "CREATE TABLE table_name_11 (tournament VARCHAR, surface VARCHAR, opponent_in_the_final VARCHAR)",
+    "query": "SELECT tournament FROM table_name_11 WHERE surface = \"grass\" AND opponent_in_the_final = \"paul baccanello\""
+  },
+  {
+    "question": "When is the earliest year in milan that guillermo vilas was champion?",
+    "context": "CREATE TABLE table_name_43 (year INTEGER, location VARCHAR, champion VARCHAR)",
+    "query": "SELECT MIN(year) FROM table_name_43 WHERE location = \"milan\" AND champion = \"guillermo vilas\""
+  },
+  {
+    "question": "Where in 1985 was tim mayotte runner up?",
+    "context": "CREATE TABLE table_name_13 (location VARCHAR, year VARCHAR, runner_up VARCHAR)",
+    "query": "SELECT location FROM table_name_13 WHERE year > 1985 AND runner_up = \"tim mayotte\""
+  },
+  {
+    "question": "What was the score when stefan edberg won after 1978?",
+    "context": "CREATE TABLE table_name_68 (score VARCHAR, year VARCHAR, champion VARCHAR)",
+    "query": "SELECT score FROM table_name_68 WHERE year > 1978 AND champion = \"stefan edberg\""
+  },
+  {
+    "question": "What is the Facility ID that has a City of license of wheeling, and a ERP kW less than 4.5?",
+    "context": "CREATE TABLE table_name_52 (facility_id INTEGER, city_of_license VARCHAR, erp_kw VARCHAR)",
+    "query": "SELECT MAX(facility_id) FROM table_name_52 WHERE city_of_license = \"wheeling\" AND erp_kw < 4.5"
+  },
+  {
+    "question": "What is the City of license that has a ERP kW more than 4.5 and w23dr-d?",
+    "context": "CREATE TABLE table_name_45 (city_of_license VARCHAR, erp_kw VARCHAR, station VARCHAR)",
+    "query": "SELECT city_of_license FROM table_name_45 WHERE erp_kw > 4.5 AND station = \"w23dr-d\""
+  },
+  {
+    "question": "What is the location that has a date of demolition of 1940 and has a church named Christ Church Greyfriars?",
+    "context": "CREATE TABLE table_name_46 (location VARCHAR, date_of_demolition VARCHAR, church_name VARCHAR)",
+    "query": "SELECT location FROM table_name_46 WHERE date_of_demolition = 1940 AND church_name = \"christ church greyfriars\""
+  },
+  {
+    "question": "How many dates of demolition are located on Wood Street?",
+    "context": "CREATE TABLE table_name_7 (date_of_demolition VARCHAR, location VARCHAR)",
+    "query": "SELECT COUNT(date_of_demolition) FROM table_name_7 WHERE location = \"wood street\""
+  },
+  {
+    "question": "What was Olga Govortsova's score when she played on a clay surface on 19 May 2008?",
+    "context": "CREATE TABLE table_name_11 (score VARCHAR, surface VARCHAR, date VARCHAR)",
+    "query": "SELECT score FROM table_name_11 WHERE surface = \"clay\" AND date = \"19 may 2008\""
+  },
+  {
+    "question": "What was Olga Govortsova's outcome when she played on a grass surface?",
+    "context": "CREATE TABLE table_name_59 (outcome VARCHAR, surface VARCHAR)",
+    "query": "SELECT outcome FROM table_name_59 WHERE surface = \"grass\""
+  },
+  {
+    "question": "What was Olga Govortsova's goal when she played on a clay surface on 26 May 2012?",
+    "context": "CREATE TABLE table_name_84 (score VARCHAR, surface VARCHAR, date VARCHAR)",
+    "query": "SELECT score FROM table_name_84 WHERE surface = \"clay\" AND date = \"26 may 2012\""
+  },
+  {
+    "question": "Which mountain range has a rank of 19?",
+    "context": "CREATE TABLE table_name_35 (mountain_range VARCHAR, rank VARCHAR)",
+    "query": "SELECT mountain_range FROM table_name_35 WHERE rank = 19"
+  },
+  {
+    "question": "Which location includes Coast Mountains with a rank less than 18 at Skihist Mountain?",
+    "context": "CREATE TABLE table_name_41 (location VARCHAR, mountain_peak VARCHAR, mountain_range VARCHAR, rank VARCHAR)",
+    "query": "SELECT location FROM table_name_41 WHERE mountain_range = \"coast mountains\" AND rank < 18 AND mountain_peak = \"skihist mountain\""
+  },
+  {
+    "question": "Which mountain range includes Mount Hubbard?",
+    "context": "CREATE TABLE table_name_64 (mountain_range VARCHAR, mountain_peak VARCHAR)",
+    "query": "SELECT mountain_range FROM table_name_64 WHERE mountain_peak = \"mount hubbard\""
+  },
+  {
+    "question": "Which province includes Axel Heiberg Island?",
+    "context": "CREATE TABLE table_name_25 (province VARCHAR, mountain_range VARCHAR)",
+    "query": "SELECT province FROM table_name_25 WHERE mountain_range = \"axel heiberg island\""
+  },
+  {
+    "question": "What are the notes of events that finished in 12th position?",
+    "context": "CREATE TABLE table_name_94 (notes VARCHAR, position VARCHAR)",
+    "query": "SELECT notes FROM table_name_94 WHERE position = \"12th\""
+  },
+  {
+    "question": "Which venue was finished in 2nd position in 1985?",
+    "context": "CREATE TABLE table_name_40 (venue VARCHAR, position VARCHAR, year VARCHAR)",
+    "query": "SELECT venue FROM table_name_40 WHERE position = \"2nd\" AND year = 1985"
+  },
+  {
+    "question": "What is the average year of events that took place in Antwerp, Belgium?",
+    "context": "CREATE TABLE table_name_97 (year INTEGER, venue VARCHAR)",
+    "query": "SELECT AVG(year) FROM table_name_97 WHERE venue = \"antwerp, belgium\""
+  },
+  {
+    "question": "What's the year of the event that took place most recently in Antwerp, Belgium with team competition notes?",
+    "context": "CREATE TABLE table_name_42 (year INTEGER, notes VARCHAR, venue VARCHAR)",
+    "query": "SELECT MAX(year) FROM table_name_42 WHERE notes = \"team competition\" AND venue = \"antwerp, belgium\""
+  },
+  {
+    "question": "What was the label's format LP and catalog of CH-9192?",
+    "context": "CREATE TABLE table_name_76 (label VARCHAR, format VARCHAR, catalog VARCHAR)",
+    "query": "SELECT label FROM table_name_76 WHERE format = \"lp\" AND catalog = \"ch-9192\""
+  },
+  {
+    "question": "When was Catalog CHD-9192 published?",
+    "context": "CREATE TABLE table_name_66 (date VARCHAR, catalog VARCHAR)",
+    "query": "SELECT date FROM table_name_66 WHERE catalog = \"chd-9192\""
+  },
+  {
+    "question": "I need the FCC info on the radio Frequency MHz 107.5?",
+    "context": "CREATE TABLE table_name_64 (fcc_info VARCHAR, frequency_mhz VARCHAR)",
+    "query": "SELECT fcc_info FROM table_name_64 WHERE frequency_mhz = 107.5"
+  },
+  {
+    "question": "Give me the MHz Frequency of Allapattah, Florida.",
+    "context": "CREATE TABLE table_name_28 (frequency_mhz VARCHAR, city_of_license VARCHAR)",
+    "query": "SELECT frequency_mhz FROM table_name_28 WHERE city_of_license = \"allapattah, florida\""
+  },
+  {
+    "question": "What class does the w298ak sign belong to?",
+    "context": "CREATE TABLE table_name_10 (class VARCHAR, call_sign VARCHAR)",
+    "query": "SELECT class FROM table_name_10 WHERE call_sign = \"w298ak\""
+  },
+  {
+    "question": "What class is ERP W of 800?",
+    "context": "CREATE TABLE table_name_9 (class VARCHAR, erp_w VARCHAR)",
+    "query": "SELECT class FROM table_name_9 WHERE erp_w = 800"
+  },
+  {
+    "question": "What is the total of Goals Conceded that has Points smaller than 21 and a Lost thats smaller than 8?",
+    "context": "CREATE TABLE table_name_10 (goals_conceded INTEGER, points VARCHAR, lost VARCHAR)",
+    "query": "SELECT SUM(goals_conceded) FROM table_name_10 WHERE points < 21 AND lost < 8"
+  },
+  {
+    "question": "What's the total of Lost that's got Points larger than 28, Draw of 5, and Place that's smaller than 1?",
+    "context": "CREATE TABLE table_name_69 (lost INTEGER, place VARCHAR, points VARCHAR, draw VARCHAR)",
+    "query": "SELECT SUM(lost) FROM table_name_69 WHERE points > 28 AND draw = 5 AND place < 1"
+  },
+  {
+    "question": "What's the total of Goals Scored with Points that's smaller than 27, and a Team of C.D. Atl\u00e9tico Balboa?",
+    "context": "CREATE TABLE table_name_40 (goals_scored INTEGER, points VARCHAR, team VARCHAR)",
+    "query": "SELECT SUM(goals_scored) FROM table_name_40 WHERE points < 27 AND team = \"c.d. atl\u00e9tico balboa\""
+  },
+  {
+    "question": "What is listed as the Highest Played and that has a Place that is larger than 10?",
+    "context": "CREATE TABLE table_name_9 (played INTEGER, place INTEGER)",
+    "query": "SELECT MAX(played) FROM table_name_9 WHERE place > 10"
+  },
+  {
+    "question": "What is listed as the Highest Played, has Points of 17, and Draw that is smaller than 5?",
+    "context": "CREATE TABLE table_name_19 (played INTEGER, points VARCHAR, draw VARCHAR)",
+    "query": "SELECT MAX(played) FROM table_name_19 WHERE points = 17 AND draw < 5"
+  },
+  {
+    "question": "When was the game that ended with a score of 6-4?",
+    "context": "CREATE TABLE table_name_38 (date VARCHAR, score VARCHAR)",
+    "query": "SELECT date FROM table_name_38 WHERE score = \"6-4\""
+  },
+  {
+    "question": "What was the score on April 8?",
+    "context": "CREATE TABLE table_name_39 (score VARCHAR, date VARCHAR)",
+    "query": "SELECT score FROM table_name_39 WHERE date = \"april 8\""
+  },
+  {
+    "question": "What was the decision in Minnesota?",
+    "context": "CREATE TABLE table_name_12 (decision VARCHAR, home VARCHAR)",
+    "query": "SELECT decision FROM table_name_12 WHERE home = \"minnesota\""
+  },
+  {
+    "question": "Which score has a record of 58\u201315\u20138?",
+    "context": "CREATE TABLE table_name_80 (score VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_80 WHERE record = \"58\u201315\u20138\""
+  },
+  {
+    "question": "Which section has a level of Tier 3, is in the 6th position, and is in the 1937-38 season?",
+    "context": "CREATE TABLE table_name_74 (section VARCHAR, season VARCHAR, level VARCHAR, position VARCHAR)",
+    "query": "SELECT section FROM table_name_74 WHERE level = \"tier 3\" AND position = \"6th\" AND season = \"1937-38\""
+  },
+  {
+    "question": "Which section is in the 6th position?",
+    "context": "CREATE TABLE table_name_8 (section VARCHAR, position VARCHAR)",
+    "query": "SELECT section FROM table_name_8 WHERE position = \"6th\""
+  },
+  {
+    "question": "Name the attendance with date of june 11",
+    "context": "CREATE TABLE table_name_92 (attendance VARCHAR, date VARCHAR)",
+    "query": "SELECT attendance FROM table_name_92 WHERE date = \"june 11\""
+  },
+  {
+    "question": "Which partnership has a run number of 27?",
+    "context": "CREATE TABLE table_name_70 (partnerships VARCHAR, runs VARCHAR)",
+    "query": "SELECT partnerships FROM table_name_70 WHERE runs = \"27\""
+  },
+  {
+    "question": "What venue did the parntership of shoaib malik / misbah-ul-haq occur?",
+    "context": "CREATE TABLE table_name_79 (venue VARCHAR, partnerships VARCHAR)",
+    "query": "SELECT venue FROM table_name_79 WHERE partnerships = \"shoaib malik / misbah-ul-haq\""
+  },
+  {
+    "question": "What venue did the partnership of herschelle gibbs / justin kemp happen?",
+    "context": "CREATE TABLE table_name_74 (venue VARCHAR, partnerships VARCHAR)",
+    "query": "SELECT venue FROM table_name_74 WHERE partnerships = \"herschelle gibbs / justin kemp\""
+  },
+  {
+    "question": "What is the number Played that has 310 Points for?",
+    "context": "CREATE TABLE table_name_77 (played VARCHAR, points_for VARCHAR)",
+    "query": "SELECT played FROM table_name_77 WHERE points_for = \"310\""
+  },
+  {
+    "question": "What Losing bonus has a Points against of 588?",
+    "context": "CREATE TABLE table_name_62 (losing_bonus VARCHAR, points_against VARCHAR)",
+    "query": "SELECT losing_bonus FROM table_name_62 WHERE points_against = \"588\""
+  },
+  {
+    "question": "What Tries against has a Losing bonus of 7?",
+    "context": "CREATE TABLE table_name_43 (tries_against VARCHAR, losing_bonus VARCHAR)",
+    "query": "SELECT tries_against FROM table_name_43 WHERE losing_bonus = \"7\""
+  },
+  {
+    "question": "What Try bonus has a Points against of 488?",
+    "context": "CREATE TABLE table_name_61 (try_bonus VARCHAR, points_against VARCHAR)",
+    "query": "SELECT try_bonus FROM table_name_61 WHERE points_against = \"488\""
+  },
+  {
+    "question": "What Points for has a Try bonus of 140?",
+    "context": "CREATE TABLE table_name_26 (points_for VARCHAR, try_bonus VARCHAR)",
+    "query": "SELECT points_for FROM table_name_26 WHERE try_bonus = \"140\""
+  },
+  {
+    "question": "What Drawn has a Tries against of 0?",
+    "context": "CREATE TABLE table_name_90 (drawn VARCHAR, tries_against VARCHAR)",
+    "query": "SELECT drawn FROM table_name_90 WHERE tries_against = \"0\""
+  },
+  {
+    "question": "What is the days held the champion with a reign larger than 3 and 1 defense has?",
+    "context": "CREATE TABLE table_name_48 (days_held VARCHAR, reign VARCHAR, defenses VARCHAR)",
+    "query": "SELECT days_held FROM table_name_48 WHERE reign > 3 AND defenses = 1"
+  },
+  {
+    "question": "What is the days held the champion with a reign larger than 3 and less than 1 defense has?",
+    "context": "CREATE TABLE table_name_1 (days_held VARCHAR, reign VARCHAR, defenses VARCHAR)",
+    "query": "SELECT days_held FROM table_name_1 WHERE reign > 3 AND defenses < 1"
+  },
+  {
+    "question": "What is the average defenses a champion with 404 days held and a reign larger than 1 has?",
+    "context": "CREATE TABLE table_name_57 (defenses INTEGER, days_held VARCHAR, reign VARCHAR)",
+    "query": "SELECT AVG(defenses) FROM table_name_57 WHERE days_held = \"404\" AND reign > 1"
+  },
+  {
+    "question": "What is the lowest defense a champion with 345 days held has?",
+    "context": "CREATE TABLE table_name_46 (defenses INTEGER, days_held VARCHAR)",
+    "query": "SELECT MIN(defenses) FROM table_name_46 WHERE days_held = \"345\""
+  },
+  {
+    "question": "On what date was there a record of 76-72?",
+    "context": "CREATE TABLE table_name_6 (date VARCHAR, record VARCHAR)",
+    "query": "SELECT date FROM table_name_6 WHERE record = \"76-72\""
+  },
+  {
+    "question": "What was the attendance that had a loss of Ponson (1-5)?",
+    "context": "CREATE TABLE table_name_58 (attendance VARCHAR, loss VARCHAR)",
+    "query": "SELECT attendance FROM table_name_58 WHERE loss = \"ponson (1-5)\""
+  },
+  {
+    "question": "On which day was there a record of 36-39?",
+    "context": "CREATE TABLE table_name_70 (date VARCHAR, record VARCHAR)",
+    "query": "SELECT date FROM table_name_70 WHERE record = \"36-39\""
+  },
+  {
+    "question": "On what day was the record 30-31?",
+    "context": "CREATE TABLE table_name_88 (date VARCHAR, record VARCHAR)",
+    "query": "SELECT date FROM table_name_88 WHERE record = \"30-31\""
+  },
+  {
+    "question": "Who was the opponent at the game that had a loss of Leonard (7\u20138)?",
+    "context": "CREATE TABLE table_name_82 (opponent VARCHAR, loss VARCHAR)",
+    "query": "SELECT opponent FROM table_name_82 WHERE loss = \"leonard (7\u20138)\""
+  },
+  {
+    "question": "What was the score of the game when the record was 18\u201343?",
+    "context": "CREATE TABLE table_name_3 (score VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_3 WHERE record = \"18\u201343\""
+  },
+  {
+    "question": "What was the score of the game against the Royals when the record was 24\u201352?",
+    "context": "CREATE TABLE table_name_75 (score VARCHAR, opponent VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_75 WHERE opponent = \"royals\" AND record = \"24\u201352\""
+  },
+  {
+    "question": "What was the score of the game when the record was 22\u201346?",
+    "context": "CREATE TABLE table_name_36 (score VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_36 WHERE record = \"22\u201346\""
+  },
+  {
+    "question": "What is the real name of the person whose primary military specialty is shock paratrooper?",
+    "context": "CREATE TABLE table_name_51 (real_name VARCHAR, primary_military_speciality VARCHAR)",
+    "query": "SELECT real_name FROM table_name_51 WHERE primary_military_speciality = \"shock paratrooper\""
+  },
+  {
+    "question": "What is the birthplace of Pete Sanderson?",
+    "context": "CREATE TABLE table_name_71 (birthplace VARCHAR, real_name VARCHAR)",
+    "query": "SELECT birthplace FROM table_name_71 WHERE real_name = \"pete sanderson\""
+  },
+  {
+    "question": "What role did Jean-Luc Bouvier serve?",
+    "context": "CREATE TABLE table_name_30 (function__figure_ VARCHAR, real_name VARCHAR)",
+    "query": "SELECT function__figure_ FROM table_name_30 WHERE real_name = \"jean-luc bouvier\""
+  },
+  {
+    "question": "What is the real name of the person who is a pilot of the silent attack kayak?",
+    "context": "CREATE TABLE table_name_28 (real_name VARCHAR, function__figure_ VARCHAR)",
+    "query": "SELECT real_name FROM table_name_28 WHERE function__figure_ = \"pilot of the silent attack kayak\""
+  },
+  {
+    "question": "What is the code name of the person born in Liverpool?",
+    "context": "CREATE TABLE table_name_94 (code_name VARCHAR, birthplace VARCHAR)",
+    "query": "SELECT code_name FROM table_name_94 WHERE birthplace = \"liverpool\""
+  },
+  {
+    "question": "What is the names for the medalist in the sport of canoeing?",
+    "context": "CREATE TABLE table_name_25 (name VARCHAR, sport VARCHAR)",
+    "query": "SELECT name FROM table_name_25 WHERE sport = \"canoeing\""
+  },
+  {
+    "question": "What games had the women's half middleweight event?",
+    "context": "CREATE TABLE table_name_90 (games VARCHAR, event VARCHAR)",
+    "query": "SELECT games FROM table_name_90 WHERE event = \"women's half middleweight\""
+  },
+  {
+    "question": "Who received the bronze medal in the 2000 Sydney games?",
+    "context": "CREATE TABLE table_name_95 (name VARCHAR, medal VARCHAR, games VARCHAR)",
+    "query": "SELECT name FROM table_name_95 WHERE medal = \"bronze\" AND games = \"2000 sydney\""
+  },
+  {
+    "question": "How many people attended when opponent was twins?",
+    "context": "CREATE TABLE table_name_80 (attendance VARCHAR, opponent VARCHAR)",
+    "query": "SELECT COUNT(attendance) FROM table_name_80 WHERE opponent = \"twins\""
+  },
+  {
+    "question": "Which date has a Record of 41-46?",
+    "context": "CREATE TABLE table_name_55 (date VARCHAR, record VARCHAR)",
+    "query": "SELECT date FROM table_name_55 WHERE record = \"41-46\""
+  },
+  {
+    "question": "Which score has a Record of 48-55?",
+    "context": "CREATE TABLE table_name_66 (score VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_66 WHERE record = \"48-55\""
+  },
+  {
+    "question": "Which score has a Record of 44-49?",
+    "context": "CREATE TABLE table_name_96 (score VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_96 WHERE record = \"44-49\""
+  },
+  {
+    "question": "Which score has an Opponent of white sox, and a Record of 2-0?",
+    "context": "CREATE TABLE table_name_92 (score VARCHAR, opponent VARCHAR, record VARCHAR)",
+    "query": "SELECT score FROM table_name_92 WHERE opponent = \"white sox\" AND record = \"2-0\""
+  },
+  {
+    "question": "How many votes did candice sjostrom receive?",
+    "context": "CREATE TABLE table_name_94 (popular_votes INTEGER, candidate VARCHAR)",
+    "query": "SELECT AVG(popular_votes) FROM table_name_94 WHERE candidate = \"candice sjostrom\""
+  },
+  {
+    "question": "What percentage did chris wright receive?",
+    "context": "CREATE TABLE table_name_23 (percentage VARCHAR, candidate VARCHAR)",
+    "query": "SELECT percentage FROM table_name_23 WHERE candidate = \"chris wright\""
+  },
+  {
+    "question": "How many votes for the candidate after 1992, 1.59% of the vote, and the office of us representative 4?",
+    "context": "CREATE TABLE table_name_2 (popular_votes INTEGER, year VARCHAR, office VARCHAR, percentage VARCHAR)",
+    "query": "SELECT AVG(popular_votes) FROM table_name_2 WHERE office = \"us representative 4\" AND percentage = \"1.59%\" AND year > 1992"
+  },
+  {
+    "question": "What years did J. Smith Young serve as a Representative?",
+    "context": "CREATE TABLE table_name_36 (years VARCHAR, representative VARCHAR)",
+    "query": "SELECT years FROM table_name_36 WHERE representative = \"j. smith young\""
+  },
+  {
+    "question": "Which party did Thomas L. Young belong to?",
+    "context": "CREATE TABLE table_name_58 (party VARCHAR, representative VARCHAR)",
+    "query": "SELECT party FROM table_name_58 WHERE representative = \"thomas l. young\""
+  },
+  {
+    "question": "What is the lowest total amount of medals from countries with 0 gold medals, more than 2 bronze medals, and more than 1 silver medal?",
+    "context": "CREATE TABLE table_name_57 (total INTEGER, silver VARCHAR, gold VARCHAR, bronze VARCHAR)",
+    "query": "SELECT MIN(total) FROM table_name_57 WHERE gold = 0 AND bronze > 2 AND silver > 1"
+  },
+  {
+    "question": "What is the total number of silver medals for countries of rank 14, with less than 1 total medals?",
+    "context": "CREATE TABLE table_name_66 (silver INTEGER, rank VARCHAR, total VARCHAR)",
+    "query": "SELECT SUM(silver) FROM table_name_66 WHERE rank = \"14\" AND total < 1"
+  },
+  {
+    "question": "How many tackles for the player with over 0 fumble recovries and 0 forced fumbles?",
+    "context": "CREATE TABLE table_name_96 (total VARCHAR, fumble_rec VARCHAR, fumble_force VARCHAR)",
+    "query": "SELECT COUNT(total) FROM table_name_96 WHERE fumble_rec > 0 AND fumble_force = 0"
+  },
+  {
+    "question": "How many forced fumbles for jim laney with under 2 solo tackles?",
+    "context": "CREATE TABLE table_name_20 (fumble_force VARCHAR, solo VARCHAR, player VARCHAR)",
+    "query": "SELECT COUNT(fumble_force) FROM table_name_20 WHERE solo < 2 AND player = \"jim laney\""
+  },
+  {
+    "question": "What is the high total for players with over 15 solo tackles?",
+    "context": "CREATE TABLE table_name_31 (total INTEGER, solo INTEGER)",
+    "query": "SELECT MAX(total) FROM table_name_31 WHERE solo > 15"
+  },
+  {
+    "question": "How many fumble recoveries for scott gajos with 0 forced fubmles, 0 sacks, and under 2 solo tackles?",
+    "context": "CREATE TABLE table_name_65 (fumble_rec INTEGER, solo VARCHAR, player VARCHAR, sacks VARCHAR, fumble_force VARCHAR)",
+    "query": "SELECT SUM(fumble_rec) FROM table_name_65 WHERE sacks = \"0\" AND fumble_force = \"0\" AND player = \"scott gajos\" AND solo < 2"
+  },
+  {
+    "question": "Who is the Opponent playing at 20:00 GMT at Camp Nou?",
+    "context": "CREATE TABLE table_name_64 (opponent VARCHAR, time VARCHAR, ground VARCHAR)",
+    "query": "SELECT opponent FROM table_name_64 WHERE time = \"20:00 gmt\" AND ground = \"camp nou\""
+  },
+  {
+    "question": "What time was the match played with a score of 3-2?",
+    "context": "CREATE TABLE table_name_35 (time VARCHAR, score VARCHAR)",
+    "query": "SELECT time FROM table_name_35 WHERE score = \"3-2\""
+  },
+  {
+    "question": "On which ground did the team play Aston Villa?",
+    "context": "CREATE TABLE table_name_83 (ground VARCHAR, opponent VARCHAR)",
+    "query": "SELECT ground FROM table_name_83 WHERE opponent = \"aston villa\""
+  },
+  {
+    "question": "What kind of competition was it at San Siro at 18:30 GMT?",
+    "context": "CREATE TABLE table_name_60 (competition VARCHAR, ground VARCHAR, time VARCHAR)",
+    "query": "SELECT competition FROM table_name_60 WHERE ground = \"san siro\" AND time = \"18:30 gmt\""
+  },
+  {
+    "question": "What is the total number of decile for the redwood school locality?",
+    "context": "CREATE TABLE table_name_34 (decile VARCHAR, name VARCHAR)",
+    "query": "SELECT COUNT(decile) FROM table_name_34 WHERE name = \"redwood school\""
+  },
+  {
+    "question": "Which report includes a Circuit of Tripoli?",
+    "context": "CREATE TABLE table_name_71 (report VARCHAR, circuit VARCHAR)",
+    "query": "SELECT report FROM table_name_71 WHERE circuit = \"tripoli\""
+  }
+]

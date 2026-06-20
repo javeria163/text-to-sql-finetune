@@ -1,0 +1,14 @@
+{
+  "benchmark": {
+    "Llama-3.3-70B (Groq, zero-shot)": 32.0,
+    "Qwen2.5-0.5B (fine-tuned)": 84.0
+  },
+  "eval_set_size": 100,
+  "metric": "exact match (normalized SQL)",
+  "improvement": "Fine-tuned model outperforms a 140x larger general-purpose model by 52 percentage points on this task",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "fine_tuning_method": "LoRA (r=16, alpha=32)",
+  "training_examples": 78477,
+  "epochs": 3,
+  "hosted_model": "https://huggingface.co/javeria163/text-to-sql"
+}
